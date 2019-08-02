@@ -6,7 +6,7 @@ Am Endpunkt `/api/search/meeting` können Sitzungen gesucht werden. Es wird ein 
 | sort_order  | string(asc, desc)                    | Die Reihenfolge der Sortierung. Pflichtfeld.      |
 | page        | integer > 0                          | Die Seite                                         |
 | text        | string                               | Volltext-Such-String                              |
-| id          | string(24)                           | ID der Vorlage                                    |
+| id          | string(24)                           | ID des Meeting                                    |
 | daterange   | string (%d.%m.%Y - %d.%m.%Y)         | Mit Bindestrich getrennter Datumsbereich          |
 | region      | string(24)                           | Regions-ID                                        |
 | location    | string(24)                           | Location-ID                                       |
