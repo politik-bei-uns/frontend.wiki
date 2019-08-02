@@ -6,7 +6,7 @@ Am Endpunkt `/api/search/person` können Personen gesucht werden. Es wird ein HT
 | sort_order  | string(asc, desc)                    | Die Reihenfolge der Sortierung. Pflichtfeld.      |
 | page        | integer > 0                          | Die Seite                                         |
 | text        | string                               | Volltext-Such-String                              |
-| id          | string(24)                           | ID der Vorlage                                    |
+| id          | string(24)                           | ID der Person                                     |
 | region      | string(24)                           | Regions-ID                                        |
 | location    | string(24)                           | Location-ID                                       |
 | random_seed | string                               | Seed für stabile ElasticSearch-Zufalls-Sortierung |
